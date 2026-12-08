@@ -5,7 +5,7 @@ An interactive Excel dashboard that analyzes coffee orders from January 2022 to 
 > **Credit:** The dataset and tutorial come from **Mo Chen** ([video: The ONLY EXCEL PORTFOLIO PROJECT YOU NEED](https://www.youtube.com/watch?v=m13o5aqeCbM) and [project files on GitHub](https://github.com/mochen862/excel-project-coffee-sales)). I built the dashboard layout and design in my own way. The dataset is not included in this repository, so please use the link above to get it.
 
 ## Dashboard preview
-![Coffee Shop Sales Dashboard](screenshots/dashboard.png)
+![Coffee Shop Sales Dashboard](Screenshot/dashboard.png)
 
 ## Key numbers
 | Metric | Value |
